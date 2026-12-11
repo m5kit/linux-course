@@ -8,6 +8,11 @@ import {
   Users,
 } from 'lucide-react'
 import type { LucideIcon } from 'lucide-react'
+import avatarDmitry from '@/assets/avatars/dmitry.png'
+import avatarAnna from '@/assets/avatars/anna.png'
+import avatarIgor from '@/assets/avatars/igor.png'
+import avatarMaria from '@/assets/avatars/maria.png'
+import avatarPavel from '@/assets/avatars/pavel.png'
 
 export interface CourseModule {
   id: number
@@ -91,6 +96,7 @@ export interface Review {
   name: string
   role: string
   text: string
+  avatar: string
 }
 
 export const reviews: Review[] = [
@@ -98,26 +104,31 @@ export const reviews: Review[] = [
     name: 'Дмитрий К.',
     role: 'студент 3 курса, ИТ-специальность',
     text: 'До курса боялся чёрного окна терминала. Через два месяца спокойно поднял свой первый веб-сервер на Ubuntu и развернул на нём пет-проект. Модуль по сетям — просто огонь.',
+    avatar: avatarDmitry,
   },
   {
     name: 'Анна С.',
     role: 'junior DevOps-инженер',
     text: 'Пришла на курс с нулевым опытом администрирования. Разбор systemd и прав доступа помог уверенно пройти техническое собеседование и получить первый оффер.',
+    avatar: avatarAnna,
   },
   {
     name: 'Игорь В.',
     role: 'студент колледжа',
     text: 'Понравился формат: короткие уроки, много практики, менторы реально отвечают. Bash-скрипты теперь пишу для автоматизации учебных лабораторных.',
+    avatar: avatarIgor,
   },
   {
     name: 'Мария Л.',
     role: 'системный администратор',
     text: 'Работала эникеем, хотела систематизировать знания. Курс закрыл пробелы в сетях и безопасности — настроила VPN и файрвол для всего офиса самостоятельно.',
+    avatar: avatarMaria,
   },
   {
     name: 'Павел Т.',
     role: 'выпускник курса',
     text: 'Итоговый проект стал главным аргументом на собеседовании: показал настроенный сервер с мониторингом и рассказал, как всё работает. Взяли с первого раза.',
+    avatar: avatarPavel,
   },
 ]
 
