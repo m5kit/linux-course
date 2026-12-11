@@ -1,0 +1,19 @@
+.reviews-slider .swiper-button-prev,
+.reviews-slider .swiper-button-next {
+  color: var(--primary);
+}
+
+.reviews-slider .swiper-button-prev::after,
+.reviews-slider .swiper-button-next::after {
+  font-size: 1.5rem;
+}
+
+.reviews-slider .swiper-pagination-bullet {
+  background: var(--muted-foreground);
+  opacity: 0.4;
+}
+
+.reviews-slider .swiper-pagination-bullet-active {
+  background: var(--primary);
+  opacity: 1;
+}

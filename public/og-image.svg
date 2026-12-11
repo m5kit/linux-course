@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#000000"/>
+      <stop offset="1" stop-color="#1a1a1a"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect x="80" y="120" width="1040" height="390" rx="16" fill="#232323" stroke="#333333"/>
+  <rect x="80" y="120" width="1040" height="48" rx="16" fill="#2e2e2e"/>
+  <rect x="80" y="152" width="1040" height="16" fill="#2e2e2e"/>
+  <circle cx="116" cy="144" r="9" fill="#ef4444"/>
+  <circle cx="148" cy="144" r="9" fill="#eab308"/>
+  <circle cx="180" cy="144" r="9" fill="#22c55e"/>
+  <text x="112" y="220" font-family="ui-monospace, monospace" font-size="30" fill="#e0a458">student@linux-course:~$</text>
+  <text x="392" y="220" font-family="ui-monospace, monospace" font-size="30" fill="#efefef">fetch</text>
+  <text x="112" y="280" font-family="ui-monospace, monospace" font-size="26" fill="#e0a458">OS:</text>
+  <text x="240" y="280" font-family="ui-monospace, monospace" font-size="26" fill="#efefef">Ubuntu 24.04.1 LTS x86_64</text>
+  <text x="112" y="330" font-family="ui-monospace, monospace" font-size="26" fill="#e0a458">Course:</text>
+  <text x="240" y="330" font-family="ui-monospace, monospace" font-size="26" fill="#efefef">Системное и сетевое администрирование</text>
+  <text x="112" y="380" font-family="ui-monospace, monospace" font-size="26" fill="#e0a458">Modules:</text>
+  <text x="240" y="380" font-family="ui-monospace, monospace" font-size="26" fill="#efefef">bash · права · systemd · сети · безопасность</text>
+  <text x="112" y="430" font-family="ui-monospace, monospace" font-size="26" fill="#e0a458">Format:</text>
+  <text x="240" y="430" font-family="ui-monospace, monospace" font-size="26" fill="#efefef">8 недель практики в терминале</text>
+  <text x="80" y="580" font-family="ui-monospace, monospace" font-size="34" font-weight="bold" fill="#efefef">Linux: системное и сетевое администрирование</text>
+</svg>
