@@ -3,6 +3,7 @@ import { SectionPagination } from '@/components/SectionPagination'
 import { About } from '@/components/sections/About'
 import { Advantages } from '@/components/sections/Advantages'
 import { Contacts } from '@/components/sections/Contacts'
+import { Faq } from '@/components/sections/Faq'
 import { Hero } from '@/components/sections/Hero'
 import { Pricing } from '@/components/sections/Pricing'
 import { Program } from '@/components/sections/Program'
@@ -15,6 +16,7 @@ const SECTIONS = [
   { id: 'advantages', label: 'Преимущества' },
   { id: 'reviews', label: 'Отзывы' },
   { id: 'pricing', label: 'Тарифы' },
+  { id: 'faq', label: 'FAQ' },
   { id: 'contacts', label: 'Контакты' },
 ] as const
 
@@ -83,6 +85,9 @@ export default function App() {
         </section>
         <section id="pricing" className={sectionClassName}>
           <Pricing onCtaClick={scrollToContacts} />
+        </section>
+        <section id="faq" className={sectionClassName}>
+          <Faq />
         </section>
         <section id="contacts" className={sectionClassName}>
           <Contacts />
