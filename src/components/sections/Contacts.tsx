@@ -15,6 +15,8 @@ const socialLinks = [
 export function Contacts() {
   const [name, setName] = useState('')
   const [email, setEmail] = useState('')
+  const [phone, setPhone] = useState('')
+  const [consent, setConsent] = useState(false)
   const [submitted, setSubmitted] = useState(false)
 
   const handleSubmit = (event: FormEvent<HTMLFormElement>) => {
@@ -38,31 +40,55 @@ export function Contacts() {
                 Заявка отправлена!
               </p>
               <p className="text-muted-foreground">
-                Спасибо, {name}. Мы свяжемся с вами по адресу {email}.
+                Спасибо, {name}. Мы свяжемся с вами по адресу {email} и
+                телефону {phone}.
               </p>
             </div>
           ) : (
-            <form
-              onSubmit={handleSubmit}
-              className="flex flex-col gap-4 sm:flex-row"
-            >
-              <Input
-                required
-                type="text"
-                placeholder="Ваше имя"
-                value={name}
-                onChange={(event) => setName(event.target.value)}
-                aria-label="Имя"
-              />
-              <Input
-                required
-                type="email"
-                placeholder="Email"
-                value={email}
-                onChange={(event) => setEmail(event.target.value)}
-                aria-label="Email"
-              />
-              <Button type="submit" className="sm:shrink-0">
+            <form onSubmit={handleSubmit} className="flex flex-col gap-4">
+              <div className="flex flex-col gap-4 sm:flex-row">
+                <Input
+                  required
+                  type="text"
+                  placeholder="Ваше имя"
+                  value={name}
+                  onChange={(event) => setName(event.target.value)}
+                  aria-label="Имя"
+                />
+                <Input
+                  required
+                  type="email"
+                  placeholder="Email"
+                  value={email}
+                  onChange={(event) => setEmail(event.target.value)}
+                  aria-label="Email"
+                />
+                <Input
+                  required
+                  type="tel"
+                  placeholder="+7 (900) 000-00-00"
+                  pattern="^\\+?[0-9\\s\\-\\(\\)]{10,18}$"
+                  value={phone}
+                  onChange={(event) => setPhone(event.target.value)}
+                  aria-label="Телефон"
+                />
+              </div>
+              <label className="flex cursor-pointer items-start gap-3 text-sm text-muted-foreground select-none">
+                <input
+                  required
+                  type="checkbox"
+                  checked={consent}
+                  onChange={(event) => setConsent(event.target.checked)}
+                  className="mt-0.5 size-4 shrink-0 accent-primary"
+                />
+                Согласен на обработку персональных данных в соответствии с
+                политикой конфиденциальности
+              </label>
+              <Button
+                type="submit"
+                disabled={!consent}
+                className="sm:self-start"
+              >
                 Записаться
               </Button>
             </form>
