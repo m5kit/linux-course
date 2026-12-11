@@ -28,7 +28,7 @@ export function Hero({ onCtaClick }: HeroProps) {
             <ArrowRight className="size-4" aria-hidden />
           </Button>
           <p className="font-mono text-sm text-muted-foreground">
-            $ sudo apt install новая-профессия
+            $ sudo apt install новая-профессия --ci-cd
           </p>
         </div>
       </div>
