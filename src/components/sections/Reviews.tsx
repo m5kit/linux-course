@@ -46,9 +46,20 @@ export function Reviews() {
                     {review.text}
                   </p>
                 </CardContent>
-                <CardFooter className="flex-col items-start gap-0.5">
-                  <p className="font-semibold text-foreground">{review.name}</p>
-                  <p className="text-sm text-muted-foreground">{review.role}</p>
+                <CardFooter className="flex-row items-center gap-3">
+                  <img
+                    src={review.avatar}
+                    alt={`Фото: ${review.name}`}
+                    className="size-11 shrink-0 rounded-full object-cover ring-2 ring-primary/30"
+                  />
+                  <div className="flex flex-col gap-0.5">
+                    <p className="font-semibold text-foreground">
+                      {review.name}
+                    </p>
+                    <p className="text-sm text-muted-foreground">
+                      {review.role}
+                    </p>
+                  </div>
                 </CardFooter>
               </Card>
             </SwiperSlide>
